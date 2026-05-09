@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sony 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+html,body{
+scroll-behavior:smooth;
+overflow-x:hidden;
+background:radial-gradient(circle,#0a0010,#000);
+color:white;
+-webkit-tap-highlight-color:transparent;
+touch-action:manipulation;
+}
+
+/* INTRO */
+
+.intro{
+position:fixed;
+inset:0;
+background:black;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+z-index:9999;
+}
+
+.heartBox{
+position:relative;
+width:260px;
+height:260px;
+}
+
+.smallHeart{
+position:absolute;
+color:#ff4f81;
+font-size:18px;
+animation:pop 1.5s forwards;
+opacity:0;
+}
+
+@keyframes pop{
+0%{transform:scale(0);opacity:0;}
+100%{transform:scale(1);opacity:1;}
+}
+
+.bigHeart{
+font-size:0;
+color:#ff2e63;
+text-shadow:0 0 50px #ff2e63;
+animation:grow 2s 3s forwards;
+}
+
+@keyframes grow{
+to{font-size:140px;}
+}
+
+.slideText{
+position:absolute;
+top:65%;
+font-size:0;
+opacity:0;
+background:linear-gradient(90deg,#fff,#ffb6ff,#a0ffd1);
+-webkit-background-clip:text;
+color:transparent;
+animation:slide 2s 4s forwards;
+}
+
+@keyframes slide{
+to{font-size:55px;opacity:1;}
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6') center/cover;
+position:relative;
+}
+
+.hero::after{
+content:'';
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.6);
+}
+
+.hero h1{
+font-size:55px;
+color:#ff7aa8;
+position:relative;
+z-index:2;
+}
+
+/* SECTIONS */
+
+.section{
+padding:80px 10%;
+}
+
+.card{
+background:rgba(255,255,255,0.06);
+padding:30px;
+border-radius:25px;
+backdrop-filter:blur(12px);
+margin-bottom:30px;
+}
+
+/* PHOTO BOOK */
+
+.book{
+display:flex;
+overflow-x:auto;
+gap:20px;
+}
+
+.book img{
+width:300px;
+height:420px;
+object-fit:cover;
+border-radius:20px;
+}
+
+/* VIDEO */
+
+video{
+width:100%;
+border-radius:20px;
+margin-top:15px;
+}
+
+/* MAIL */
+
+.mail{
+background:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:18px;
+margin-top:15px;
+border-left:4px solid #ff4f81;
+cursor:pointer;
+transition:0.4s;
+}
+
+.mail:hover{
+transform:scale(1.02);
+background:rgba(255,255,255,0.08);
+}
+
+/* HEART FLOAT */
+
+.heart{
+position:fixed;
+color:#ff4f81;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+from{transform:translateY(100vh);}
+to{transform:translateY(-10vh);}
+}
+
+/* CAKE */
+
+.cake{
+font-size:120px;
+cursor:pointer;
+animation:bounce 2s infinite;
+text-align:center;
+}
+
+@keyframes bounce{
+50%{transform:translateY(-15px);}
+}
+
+/* LETTER */
+
+.envelope{
+font-size:90px;
+cursor:pointer;
+text-align:center;
+}
+
+#letter{
+display:none;
+color:#ffd6f0;
+margin-top:10px;
+text-align:center;
+}
+
+/* END */
+
+.end{
+position:fixed;
+inset:0;
+background:black;
+display:none;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+z-index:99999;
+text-align:center;
+}
+
+.end h1{
+color:#ff7aa8;
+font-size:45px;
+}
+
+/* LANDSCAPE */
+
+@media screen and (orientation: landscape){
+
+.hero h1{
+font-size:40px;
+}
+
+.section{
+padding:40px 8%;
+}
+
+.book img{
+width:220px;
+height:320px;
+}
+
+.card{
+padding:20px;
+}
+
+.cake{
+font-size:90px;
+}
+
+.slideText{
+font-size:35px !important;
+}
+
+video{
+max-height:80vh;
+object-fit:cover;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+
+<div class="intro" id="intro">
+<div class="heartBox" id="box"></div>
+<div class="bigHeart">❤</div>
+<div class="slideText">💖 Happy Birthday Sony 💖</div>
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+<h1>🌸 Romantic Garden Surprise 💖</h1>
+</section>
+
+<!-- PHOTO BOOK -->
+
+<section class="section">
+<div class="card">
+
+<h2>📖 Memories</h2>
+
+<div class="book">
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+<img src="photo4.jpg">
+<img src="photo5.jpg">
+<img src="photo6.jpg">
+</div>
+
+</div>
+</section>
+
+<!-- VIDEOS -->
+
+<section class="section">
+<div class="card">
+
+<h2>🎬 Videos</h2>
+
+<video src="video1.mp4" controls></video>
+<video src="video2.mp4" controls></video>
+
+</div>
+</section>
+
+<!-- MAIL SECTION -->
+
+<section class="section">
+<div class="card">
+
+<h2>💌 Mail Box</h2>
+
+<div class="mail" onclick="openMail1()">
+
+<h3>💖 Best Wishes To Sonyy Monyy</h3>
+
+<div id="mailText1" style="display:none; margin-top:15px;">
+
+<p>
+I truly wish that your life becomes full of happiness, success, peace, and beautiful moments.
+No matter how difficult life becomes sometimes, I always hope you stay strong and never lose your smile.
+You deserve every beautiful thing in this world because your heart is pure and special.
+
+I want to see you achieving your dreams, making your family proud, and becoming the happiest version of yourself.
+Life will always have happy and painful moments, but I believe you are strong enough to face every challenge bravely.
+Even when things become difficult, never stop believing in yourself because you are capable of amazing things.
+
+May your future shine brighter than the stars, may your heart always stay peaceful, and may God protect you from every sadness.
+No matter where life takes us, I will always pray for your happiness and success forever. 💖
+</p>
+
+</div>
+
+</div>
+
+<div class="mail" onclick="openMail2()">
+
+<h3>🌙 You Are The Best Part Of My Life Moon</h3>
+
+<div id="mailText2" style="display:none; margin-top:15px;">
+
+<p>
+Meeting you was one of the most beautiful things that ever happened in my life.
+Sometimes I feel like I am the luckiest person because I got a chance to know someone as special and precious as you.
+
+The moments I spent with you, the talks we had, the memories we created — all of them became a beautiful part of my heart that I can never forget.
+Whenever I feel lonely, sad, or emotionally tired, your memories somehow make me feel peaceful and happy again.
+
+I don’t know how to explain it perfectly, but I feel deeply connected to you.
+Even one day without talking to you feels strange and incomplete to me because your presence became an important part of my daily life.
+
+You are not just a person to me; you are a beautiful feeling, a comfort, and one of the reasons behind many of my smiles.
+No matter what happens in life, I will always remember you and the beautiful moments we shared together forever. 💖
+</p>
+
+</div>
+
+</div>
+
+<div class="mail" onclick="openMail3()">
+
+<h3>💌 To My Sanu</h3>
+
+<div id="mailText3" style="display:none; margin-top:15px;">
+
+<p>
+जसरी बाँच्नका लागि सास चाहिन्छ, जसरी शरीरलाई खाना र पानीको आवश्यकता पर्छ, त्यसरी नै मेरो जीवनमा तिमी पनि अत्यन्तै आवश्यक भइसकेकी छौ।
+कहिलेकाहीँ त यस्तो लाग्छ कि तिमीसँग एक दिन पनि नबोल्दा मेरो दिन नै अधुरो हुन्छ।
+
+तिमी मेरो जीवनको त्यो सुन्दर भाग हौ, जसले मेरो नराम्रो समयलाई पनि राम्रो बनाइदिन्छ।
+जब म दुःखी हुन्छु, थाक्छु, वा एक्लो महसुस गर्छु, तब तिम्रो सम्झनाले मात्रै पनि मन शान्त हुन्छ।
+
+मलाई थाहा छैन भविष्यमा के हुन्छ, तर यति भने पक्का छ कि तिमीले मेरो मनमा बनाएको स्थान कहिल्यै कसैले लिन सक्दैन।
+तिमी केवल एउटा व्यक्ति होइनौ, तिमी मेरो भावना हौ, मेरो खुशी हौ, र मेरो मुटुको धेरै नजिकको मान्छे हौ।
+
+जीवनमा जति कठिन परिस्थिति आए पनि, म सधैं तिमीलाई खुशी, मुस्कुराएको, र सफल भएको हेर्न चाहन्छु।
+किनभने तिम्रो खुशी नै मेरो मनको सबैभन्दा ठूलो खुशी हो। 💖
+</p>
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- CAKE -->
+
+<section class="section">
+<div class="card">
+
+<h2>🎂 Cake Cut</h2>
+
+<div class="cake" onclick="cakeCut()">🎂</div>
+
+</div>
+</section>
+
+<!-- LETTER -->
+
+<section class="section">
+<div class="card">
+
+<h2>💌 Letter</h2>
+
+<div class="envelope" onclick="openLetter()">✉</div>
+
+<p id="letter">
+You are my universe 💖
+</p>
+
+</div>
+</section>
+
+<!-- END SCREEN -->
+
+<div class="end" id="end">
+<h1>💖 Happy Birthday Sony 💖</h1>
+<p>You are my forever story 🌸</p>
+</div>
+
+<!-- MUSIC -->
+
+<audio id="m1" src="grind.mp3" autoplay loop></audio>
+<audio id="m2" src="romantic.mp3"></audio>
+
+<script>
+
+// HEART BUILD
+
+const box=document.getElementById('box');
+
+for(let i=0;i<35;i++){
+
+let h=document.createElement('div');
+
+h.className='smallHeart';
+
+h.innerHTML='❤';
+
+h.style.left=Math.random()*260+'px';
+
+h.style.top=Math.random()*260+'px';
+
+box.appendChild(h);
+
+}
+
+// INTRO FADE
+
+setTimeout(()=>{
+
+let intro=document.getElementById('intro');
+
+intro.style.transition="opacity 1.5s ease";
+
+intro.style.opacity="0";
+
+setTimeout(()=>intro.style.display="none",1500);
+
+},7000);
+
+// FLOAT HEARTS
+
+setInterval(()=>{
+
+let h=document.createElement('div');
+
+h.className='heart';
+
+h.innerHTML='❤';
+
+h.style.left=Math.random()*100+'vw';
+
+document.body.appendChild(h);
+
+setTimeout(()=>h.remove(),6000);
+
+},400);
+
+// MUSIC SWITCH
+
+setTimeout(()=>{
+
+m1.pause();
+m2.play();
+
+},9000);
+
+// CAKE
+
+function cakeCut(){
+alert('🎂 Cake Cut! Happy Birthday 💖');
+document.getElementById('end').style.display='flex';
+}
+
+// LETTER
+
+function openLetter(){
+document.getElementById('letter').style.display='block';
+}
+
+// MAILS
+
+function openMail1(){
+let mail=document.getElementById('mailText1');
+mail.style.display=mail.style.display==='none'?'block':'none';
+}
+
+function openMail2(){
+let mail=document.getElementById('mailText2');
+mail.style.display=mail.style.display==='none'?'block':'none';
+}
+
+function openMail3(){
+let mail=document.getElementById('mailText3');
+mail.style.display=mail.style.display==='none'?'block':'none';
+}
+
+</script>
+
+</body>
+</html>
